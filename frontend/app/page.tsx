@@ -106,7 +106,7 @@ export default function Home() {
 
           const websocket =
             new WebSocket(
-              "wss://voice-ai-agent-8zab.onrender.com/audio"
+              "ws://127.0.0.1:8000/audio"
             );
 
           websocket.binaryType =
