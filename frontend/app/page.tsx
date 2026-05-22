@@ -106,7 +106,7 @@ export default function Home() {
 
           const websocket =
             new WebSocket(
-              "ws://127.0.0.1:8000/audio"
+              "wss://voice-ai-agent-8zab.onrender.com/audio"
             );
 
           websocket.binaryType =
@@ -161,13 +161,13 @@ export default function Home() {
             };
 
           websocket.onerror =
-            (error) => {
+  (event: Event) => {
 
-              console.error(
-                "WebSocket error:",
-                error
-              );
-            };
+    console.error(
+      "WebSocket error:",
+      event
+    );
+  };
         };
 
       mediaRecorder.start();
